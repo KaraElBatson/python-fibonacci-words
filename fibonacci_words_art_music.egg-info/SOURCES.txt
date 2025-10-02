@@ -1,0 +1,12 @@
+README.md
+setup.py
+fibonacci_words/__init__.py
+fibonacci_words/analysis.py
+fibonacci_words/fibonacci.py
+fibonacci_words/music.py
+fibonacci_words/visual_art.py
+fibonacci_words_art_music.egg-info/PKG-INFO
+fibonacci_words_art_music.egg-info/SOURCES.txt
+fibonacci_words_art_music.egg-info/dependency_links.txt
+fibonacci_words_art_music.egg-info/requires.txt
+fibonacci_words_art_music.egg-info/top_level.txt
